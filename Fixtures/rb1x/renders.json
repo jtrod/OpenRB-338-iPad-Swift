@@ -1,0 +1,17 @@
+[
+  {
+    "seed": 1,
+    "song_sha256": "85dcc41b2d2d9d86097751539823bb93ab0e6cbbe318524bf24c363a5ef5cbc3",
+    "wav_sha256": "2c201e482046fa70eababe6af2d38d2f8c38f792ca1dcecde5ceb84f3afdeb47"
+  },
+  {
+    "seed": 305419896,
+    "song_sha256": "7ef45288a4cc0a08e87ca797c9849adc1fdc9687e382cfd991aa76f50ae58fd0",
+    "wav_sha256": "b244cf6b2612649c1e42bcafe52ff8331a09d47b3e17d1ea3c533860ff948be4"
+  },
+  {
+    "seed": 3735928559,
+    "song_sha256": "d8612a5ca6fb6156a7d1f585e4bdcfc127600a24b47e0ce32a6dc06a137119e1",
+    "wav_sha256": "991cd2a53281fab26a26b23f2b3d7a020e277b83978ea36796679e0952ae7575"
+  }
+]

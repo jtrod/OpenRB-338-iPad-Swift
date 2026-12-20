@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "pat_btn_4_off.svg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : { "author" : "xcode", "version" : 1 },
+  "properties" : {
+    "preserves-vector-representation" : true
+  }
+}

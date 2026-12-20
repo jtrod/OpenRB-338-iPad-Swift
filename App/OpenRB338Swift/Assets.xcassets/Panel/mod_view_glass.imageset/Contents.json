@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "mod_view_glass.svg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : { "author" : "xcode", "version" : 1 },
+  "properties" : {
+    "preserves-vector-representation" : true
+  }
+}

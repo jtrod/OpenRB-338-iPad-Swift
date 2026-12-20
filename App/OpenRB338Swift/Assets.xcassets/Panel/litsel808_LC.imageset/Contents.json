@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "litsel808_LC.svg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : { "author" : "xcode", "version" : 1 },
+  "properties" : {
+    "preserves-vector-representation" : true
+  }
+}

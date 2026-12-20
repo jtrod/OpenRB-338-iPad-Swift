@@ -1,0 +1,80 @@
+[
+ {
+  "file": "AcidLoops.RBS",
+  "source": "Propellerhead FTP server/RBSongs/AcidLoops.RBS",
+  "version": "3.1",
+  "song_sha256": "44d74490b0f5aa548d05de1016e222a2840e6f52badafb64a80a6ac7c0f5fbbc",
+  "render_sha256": "3ac0a1f49f551481c22b1a72fbe5bbb7997f59aff44987652483368813cf51df",
+  "usri": {
+   "title": "<AciD<LoopS<FroM<NowherE<",
+   "text": "This is my first song written with RB338.\r\n\r\n           RB-338 rules!!!!!\r\n                  Acid core rules!!!!     \r\n\r\n\r\nFinished 20/06/97, 4:48AM (!!!)",
+   "web_page": "mailto:P_JEAN@Hotmail.Com",
+   "show_on_open": 1
+  }
+ },
+ {
+  "file": "Automation.RBS",
+  "source": "Propellerhead FTP server/RBSongs/Automation.RBS",
+  "version": "3.1",
+  "song_sha256": "f689d487869a68cd41fda412b1088efa22f140a0297435bd689e65be005844b9",
+  "render_sha256": "a1edeb4882f1338049817b79aa607086dcc54e6ed5260b7da0b4fc9b290b4abe",
+  "usri": {
+   "title": "Automation by Alex Martin 1997",
+   "text": "Automation for your mind, your body and your soul...\r\n",
+   "web_page": "http://usuarios.intercom.es/oxiad",
+   "show_on_open": 1
+  }
+ },
+ {
+  "file": "DigEerieDoo.RBS",
+  "source": "Propellerhead FTP server/RBSongs/DigEerieDoo.RBS",
+  "version": "3.1",
+  "song_sha256": "009b7aff66c7dcaa0b8987b44d229bca8e12f1b0dcc31993734e66f036381272",
+  "render_sha256": "9443f1a20c9a4ec8eedbdd178ad20b06d193095f9fe41dd1fb3696dc9af4e805",
+  "usri": {
+   "title": "aug. 1997 by martin brinkmann",
+   "text": "",
+   "web_page": "http://www.informatik.uni-bremen.de/~mnb/",
+   "show_on_open": 1
+  }
+ },
+ {
+  "file": "Absence.RBS",
+  "source": "Propellerhead FTP server/RBSongs/Absence.RBS",
+  "version": "3.2",
+  "song_sha256": "0c722147ad14fe9d6fdc809e44f33a08a5f6579a0cf095d18a83a591b6321a5a",
+  "render_sha256": "d47bd6b56d16e68c5af2abe6af787b4b228557a56de1da53756b0299e7a3267b",
+  "usri": {
+   "title": "mind flight",
+   "text": "gearhead (c)\r\n\r\n",
+   "web_page": "",
+   "show_on_open": 0
+  }
+ },
+ {
+  "file": "Techno(Box).RBS",
+  "source": "Propellerhead FTP server/ModSongs/Techno(Box).RBS",
+  "version": "3.2",
+  "song_sha256": "131f3197c422967fd8fc8e1d0848575fa1780d551434ceaa5bbaec20eacf8ad4",
+  "render_sha256": "9cc6e2a16d0ce1fbc0ec663e99a206a64ce14f0660150ea0e2bd6dd186993d52",
+  "usri": {
+   "title": "",
+   "text": "\r\n(C) 1998 Pshifter\r\ne-mail : xnihilo@idirect.com\r\n",
+   "web_page": "",
+   "show_on_open": 1
+  }
+ },
+ {
+  "file": "01_Wax and Rain.RBS",
+  "source": "Propellerhead FTP server/CherryCoke TOP25/01_Wax and Rain.RBS",
+  "version": "3.2",
+  "song_sha256": "a07506514ce4e2fad669ee0fc9570629727a6d7f830c55c5265c7c58413299f0",
+  "render_sha256": "3939cbbdc798a45c88c2eb5bf326e285b567b6a5e1f6cf8a1f922bce3988a8ea",
+  "usri": {
+   "title": "ActionJackson-1st Place-CherryCoke®Radio",
+   "text": "Phases.\r\nA long-trip-house-mega-trance-listen-loud-cuz-it-ain't-half-bad track. \r\n#3 in an infinite series. \r\n\r\n                     -Action",
+   "web_page": "send comments: jacksons@lafayette.edu",
+   "show_on_open": 1
+  }
+ }
+]
